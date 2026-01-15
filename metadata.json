@@ -1,0 +1,7 @@
+{
+  "name": "FlavorGenie - AI Recipe Engine",
+  "description": "Snap a photo of your fridge and let AI suggest perfect recipes based on your ingredients, dietary needs, and meal preferences.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
